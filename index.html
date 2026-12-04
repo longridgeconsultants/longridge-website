@@ -3,8 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Strata App by Longridge Consultants: your strata, on the same page</title>
-<meta name="description" content="The Strata App gives owners and council members one shared record of their strata: every report, vote, dollar and decision, from the first message to the minutes.">
+<title>Strata App: BC strata council software for records, budgets and decisions | Longridge Consultants</title>
+<meta name="description" content="Strata software for BC councils, owners and strata managers. One shared record of the building: every report, vote, dollar and decision, from the first message to the minutes. Try the live demo.">
+<link rel="canonical" href="https://longridgeconsultants.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Longridge Consultants">
+<meta property="og:title" content="Strata App: your strata, on the same page">
+<meta property="og:description" content="One shared record for BC strata councils, owners and managers: every report, vote, dollar and decision.">
+<meta property="og:url" content="https://longridgeconsultants.com/">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://longridgeconsultants.com/#org","name":"Longridge Consultants","url":"https://longridgeconsultants.com/","email":"info@longridgeconsultants.com","areaServed":"British Columbia, Canada"},
+ {"@type":"SoftwareApplication","name":"Strata App","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://app.longridgeconsultants.com/demo","description":"Strata management software for BC strata councils, owners and strata managers: issues, meetings, budgets, bylaws and building records in one shared record.","publisher":{"@id":"https://longridgeconsultants.com/#org"}}
+]}
+</script>
 <meta name="theme-color" content="#0f172a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Cpath d='M14 46V29l10-8 10 8v17zM34 46V23l8-6 8 6v23z' fill='%23f8fafc'/%3E%3Cpath d='M10 48h44' stroke='%233b82f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -102,7 +116,7 @@ button{font:inherit;color:inherit}
 .site-nav{display:flex;align-items:center;gap:22px}
 .site-nav a:not(.btn){color:var(--soft-ink);text-decoration:none;font-weight:500;font-size:.94rem}
 .site-nav a:not(.btn):hover{color:var(--ink)}
-@media (max-width:860px){.site-nav a:not(.btn){display:none}}
+@media (max-width:980px){.site-nav a:not(.btn){display:none}}
 
 /* hero: the one dark band, like the bold edge of the app's title block */
 .hero{position:relative;background:var(--navy);color:var(--on-navy);overflow:hidden;padding-block:clamp(48px,7vw,88px) 0}
@@ -358,6 +372,29 @@ section.block{padding-block:clamp(56px,8vw,104px)}
 .circle dt{font-weight:600}
 .circle dd{margin:2px 0 0;color:var(--soft-ink);font-size:.95rem}
 
+.role.wide{margin-top:40px}
+.role.wide ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;padding-top:4px}
+.role.wide li:nth-child(2){border-top:0}
+@media (max-width:860px){.role.wide ul{grid-template-columns:minmax(0,1fr)}.role.wide li:nth-child(2){border-top:1px solid var(--line)}}
+.after-role{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px}
+
+.faq{border:1px solid var(--ink);border-radius:4px;background:var(--card)}
+.faq details{border-top:1px solid var(--line);padding:0 20px}
+.faq details:first-child{border-top:0}
+.faq summary{cursor:pointer;font-weight:600;padding:16px 28px 16px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.3rem;font-weight:500;color:var(--brand)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:var(--soft-ink);padding:0 0 18px;max-width:62ch}
+
+.founder{border-left:3px solid var(--brand);padding-left:14px}
+.founder b{color:var(--ink)}
+.demo-form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;max-width:520px;color:var(--ink)}
+.demo-form .note{margin-top:10px}
+input[type="email"]{width:100%;padding:8px 11px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--field);border-radius:6px}
+footer .guides{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;margin:-16px 0 32px;font-size:.94rem}
+footer .guides .tb-label{margin:0;flex-basis:100%}
+
 .start{margin-top:40px}
 .start .steps>li{padding-right:20px;font-size:.95rem;color:var(--soft-ink)}
 .start .s-name{color:var(--ink);font-size:1.02rem;margin-bottom:2px}
@@ -412,10 +449,12 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
     </a>
     <nav class="site-nav" aria-label="Main">
       <a href="#story">How it works</a>
-      <a href="#roles">Owners and council</a>
+      <a href="#roles">Council and owners</a>
+      <a href="#managers">Strata managers</a>
       <a href="#trust">Trust</a>
-      <a href="#about">About</a>
-      <a class="btn sm" href="https://strata-app-smoky.vercel.app/demo" target="_blank" rel="noopener">Try the live demo</a>
+      <a href="#faq">Questions</a>
+      <a href="#contact">Book a demo</a>
+      <a class="btn sm" href="https://app.longridgeconsultants.com/demo" target="_blank" rel="noopener">Try the live demo</a>
     </nav>
   </div>
 </header>
@@ -423,12 +462,12 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap">
-      <p class="eyebrow">For strata owners and council members</p>
+      <p class="eyebrow">For BC strata councils, owners and their managers</p>
       <h1>Your strata, on the <em>same page</em>.</h1>
       <p class="lede">The Strata App gives owners and council one shared record of the building: every report, vote, dollar and decision, from the first message to the minutes. Less chasing. Fewer surprises. Decisions people can follow.</p>
       <div class="hero-ctas">
         <a class="btn lg" href="#try">Try it right here</a>
-        <a class="btn lg ghost" href="https://strata-app-smoky.vercel.app/demo" target="_blank" rel="noopener">Open the full demo&nbsp;&#8599;</a>
+        <a class="btn lg ghost" href="https://app.longridgeconsultants.com/demo" target="_blank" rel="noopener">Open the full demo&nbsp;&#8599;</a>
       </div>
       <ul class="hero-facts">
         <li><strong>One record for everyone</strong>Owners, council and the manager see the same facts.</li>
@@ -461,7 +500,7 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
             <div class="app-shell">
               <nav class="app-nav" id="app-nav" aria-label="Sections of the preview"></nav>
               <div class="app-main" id="app-main" tabindex="-1">
-                <noscript><div class="card"><p>The preview needs JavaScript. You can still <a href="https://strata-app-smoky.vercel.app/demo">open the full demo</a>.</p></div></noscript>
+                <noscript><div class="card"><p>The preview needs JavaScript. You can still <a href="https://app.longridgeconsultants.com/demo">open the full demo</a>.</p></div></noscript>
               </div>
             </div>
           </div>
@@ -547,6 +586,27 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
     </div>
   </section>
 
+  <section class="block" id="managers">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">For strata managers and management firms</p>
+        <h2 class="display">Less chasing. The same judgment calls.</h2>
+        <p class="lede">The app does the filing, the cross-referencing and the reminders. You keep the relationships and the decisions that need a professional. Nothing about how you send records has to change.</p>
+      </div>
+      <article class="role wide reveal">
+        <ul>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><div><b>Send records the way you already do</b><span>Sign in and upload, or email statements, invoices and minutes to the strata's own address. Each file is put where it belongs.</span></div></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><div><b>Only decisions reach council</b><span>Mail is sorted by kind and by who must act. Council's list holds decisions, emergencies and legal matters, not every message.</span></div></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><div><b>Answer an owner once</b><span>Your reply sits on the issue, where the owner, council and next year's manager can all read it.</span></div></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><div><b>Quotes before the AGM</b><span>Scheduled maintenance is quoted ahead of the budget, and each quote and its emails stay with the job.</span></div></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><div><b>Your spending limit, built in</b><span>Work within your limit goes ahead. Work above it opens a council vote, decided as soon as enough votes are in.</span></div></li>
+          <li><span class="tick" aria-hidden="true">&#10003;</span><div><b>Every payment balances</b><span>Invoices are tied to the job, the building and the budget line, so budget against actual is always current.</span></div></li>
+        </ul>
+      </article>
+      <p class="after-role reveal"><a class="btn" href="#contact">Book a walkthrough for your firm</a> <a class="btn secondary" href="https://app.longridgeconsultants.com/demo" target="_blank" rel="noopener">See the manager's view in the demo&nbsp;&#8599;</a></p>
+    </div>
+  </section>
+
   <section class="block" id="trust">
     <div class="wrap">
       <div class="head reveal">
@@ -558,6 +618,8 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
         <div><h3>Every figure has a source</h3><p>Each decision links to the meeting that made it. Each payment links to the job, the building and the budget line it belongs to. Changes are logged.</p></div>
         <div><h3>Plain words, always</h3><p>Every status says what it means in words, never by colour alone. Each role has its own guide, and each page explains its own steps.</p></div>
         <div><h3>Your manager stays in charge</h3><p>The app takes on the record-keeping, chasing and cross-referencing. Strata managers spend their time on judgment and relationships. The app supports them. It does not replace them.</p></div>
+        <div><h3>Stored in Canada</h3><p>The app's database and the documents kept in it sit on servers in Canada. Each strata's records are kept apart from every other strata's.</p></div>
+        <div><h3>Made for BC</h3><p>Council votes, spending limits, general meetings and Form B follow the Strata Property Act. The rules library holds your strata's bylaws beside your city's, BC's and Canada's.</p></div>
       </div>
     </div>
   </section>
@@ -565,16 +627,16 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
   <section class="block">
     <div class="wrap">
       <div class="head reveal">
-        <p class="eyebrow">Everyone around the table</p>
-        <h2 class="display">The same record serves everyone who keeps a strata running.</h2>
+        <p class="eyebrow">And everyone else around the table</p>
+        <h2 class="display">The same record serves the people a strata relies on.</h2>
       </div>
       <dl class="circle reveal">
-        <div><dt>Strata managers</dt><dd>Statements and invoices organised, quotes requested ahead of the AGM, and owners' reports answered in one place.</dd></div>
         <div><dt>Contractors</dt><dd>Clear scopes, open bids, site contacts and a place to record what they found.</dd></div>
         <div><dt>Report writers</dt><dd>One-step exports for depreciation and electrical planning reports.</dd></div>
         <div><dt>Insurers</dt><dd>Reported issues, maintenance records and council's mitigation in one file.</dd></div>
         <div><dt>Realtors and buyers</dt><dd>Document packages showing whether each issue in the minutes was resolved.</dd></div>
         <div><dt>The building itself</dt><dd>Every unit, roof and tree has one ID, shared by the map, the 3D digital twin and the records.</dd></div>
+        <div><dt>The accountant</dt><dd>Monthly statements and invoices in one place, checked off by the treasurer.</dd></div>
       </dl>
       <div class="start reveal">
         <ol class="steps">
@@ -593,7 +655,7 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
         <p class="eyebrow">Live demo</p>
         <h2 class="display">Sit in every seat.</h2>
         <p class="lede" style="color:var(--on-navy-muted)">The full demo is the real app on Maple Grove, a made-up strata of 12 townhouses in Delta, BC. Sign in as any of its people, with one click and no account, and see the strata the way they do.</p>
-        <div><a class="btn lg" href="https://strata-app-smoky.vercel.app/demo" target="_blank" rel="noopener">Open the live demo&nbsp;&#8599;</a></div>
+        <div><a class="btn lg" href="https://app.longridgeconsultants.com/demo" target="_blank" rel="noopener">Open the live demo&nbsp;&#8599;</a></div>
       </div>
       <ul class="people">
         <li><b>An owner</b><span>A leak report waiting, a poll to answer</span></li>
@@ -607,6 +669,23 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
     </div>
   </section>
 
+  <section class="block" id="faq">
+    <div class="wrap split">
+      <div class="head reveal">
+        <p class="eyebrow">Questions councils ask</p>
+        <h2 class="display">Before you book a walkthrough.</h2>
+      </div>
+      <div class="faq reveal">
+        <details open><summary>Does it replace our strata manager?</summary><p>No. Your manager keeps their role and their authority. The app keeps the record, so the manager, council and owners stop re-sending the same information to each other.</p></details>
+        <details><summary>Who can see what?</summary><p>What you see depends on your role. Owners see the shared building record and their own unit's private details. Council's private business stays with council. Contractors see the jobs they are asked to quote or do. Packages for buyers, insurers and report writers hold building records only.</p></details>
+        <details><summary>Where is our information kept?</summary><p>The app's database and stored documents are on servers in Canada, and each strata's records are separate from every other strata's.</p></details>
+        <details><summary>Do owners have to learn new software?</summary><p>No. Owners who prefer email can keep using it: messages sent to the strata's address are filed on the record. Those who sign in get a To do list and a guide written for their role.</p></details>
+        <details><summary>How do we get started?</summary><p>With a 30-minute walkthrough for your council or manager. Set-up then starts with your strata plan number, your municipality and your bylaws, followed by your records: minutes, reports, statements, invoices and site plans.</p></details>
+        <details><summary>Who pays, and what does it cost?</summary><p>The strata corporation or its management firm, not individual owners. Pricing is being set with the first BC stratas now. Tell us the size of your strata and you will have a figure before anything is set up.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="about">
     <div class="wrap split">
       <div class="head reveal">
@@ -616,6 +695,7 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
       <div class="prose reveal">
         <p>Longridge Consultants started with a practical question: why is it so hard for a strata council to know what its buildings need, what it has already spent, and what comes next?</p>
         <p>The answer was in the records. They just weren't connected. Longridge builds tools that turn those records into maps, 3D digital twins and live budgets, so councils, owners and managers can make decisions on evidence, and make them together.</p>
+        <p class="founder"><b>Jacob Longridge, founder.</b> A townhouse owner and strata council treasurer in Delta, BC, who maps and models buildings from their plans and records. The Strata App is built from the council side of the table, on the questions a council actually has to answer.</p>
       </div>
     </div>
   </section>
@@ -623,15 +703,22 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
   <section class="block" id="contact">
     <div class="wrap split">
       <div class="head reveal">
-        <p class="eyebrow">Contact</p>
+        <p class="eyebrow">Book a demo</p>
         <h2 class="display">Let's talk about your strata.</h2>
+        <p class="lede">A 30-minute walkthrough for your council or your management firm, on the demo strata or with your own questions.</p>
       </div>
       <div class="prose reveal">
-        <p>Book a 30-minute walkthrough of the Strata App for your council, or send a note about your building.</p>
+        <form class="demo-form" id="demo-form" action="mailto:info@longridgeconsultants.com?subject=Strata%20App%20demo" method="post" enctype="text/plain">
+          <div class="field"><label for="d-name">Your name</label><input id="d-name" name="Name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="d-email">Email</label><input id="d-email" name="Email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="d-strata">Strata plan or management firm</label><input id="d-strata" name="Strata" type="text" placeholder="For example: NW 1234, or your firm's name" required></div>
+          <button class="btn lg" type="submit">Request a walkthrough</button>
+          <p class="note" id="form-note" aria-live="polite">This opens your email with the request filled in, ready to send.</p>
+        </form>
+        <p>Or write directly:</p>
         <div class="mail">
           <code id="email">info@longridgeconsultants.com</code>
           <button class="btn secondary" id="copy" type="button">Copy email</button>
-          <a class="btn" href="mailto:info@longridgeconsultants.com?subject=Strata%20App%20demo">Email to book a demo</a>
         </div>
         <p class="note" id="copy-note" aria-live="polite"></p>
       </div>
@@ -643,9 +730,15 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
   <div class="tb">
     <div><span class="tb-label">Firm</span><strong>Longridge Consultants</strong></div>
     <div><span class="tb-label">Web</span><span>longridgeconsultants.com</span></div>
-    <div><span class="tb-label">Product</span><span><a href="https://strata-app-smoky.vercel.app/demo" target="_blank" rel="noopener">Strata App</a></span></div>
+    <div><span class="tb-label">Product</span><span><a href="https://app.longridgeconsultants.com/demo" target="_blank" rel="noopener">Strata App</a></span></div>
     <div><span class="tb-label">Year</span><span>2026</span></div>
   </div>
+  <nav class="guides" aria-label="Guides for BC strata councils">
+    <span class="tb-label">Guides for BC strata councils</span>
+    <a href="/electrical-planning-reports/">Electrical planning reports</a>
+    <a href="/depreciation-reports/">Depreciation reports and the budget</a>
+    <a href="/council-handover/">Council handover checklist</a>
+  </nav>
 </footer>
 
 <script>
@@ -1117,6 +1210,16 @@ footer .tb span:not(.tb-label){font-weight:600;font-size:.94rem;overflow-wrap:an
   } else {
     document.documentElement.classList.remove('js');
   }
+
+  $('demo-form').addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f.checkValidity()) return;
+    e.preventDefault();
+    var name = f.elements.Name.value.trim(), email = f.elements.Email.value.trim(), strata = f.elements.Strata.value.trim();
+    var body = 'Hello,\n\nI would like a 30-minute walkthrough of the Strata App.\n\nName: ' + name + '\nEmail: ' + email + '\nStrata plan or management firm: ' + strata + '\n\nTimes that suit me:\n';
+    window.location.href = 'mailto:info@longridgeconsultants.com?subject=' + encodeURIComponent('Strata App demo: ' + strata) + '&body=' + encodeURIComponent(body);
+    $('form-note').textContent = 'Your email should now be open with the request filled in. If nothing opened, write to info@longridgeconsultants.com.';
+  });
 
   $('copy').addEventListener('click', function () {
     var text = $('email').textContent, note = $('copy-note');
